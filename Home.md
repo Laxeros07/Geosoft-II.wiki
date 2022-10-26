@@ -1,3 +1,6 @@
+[Pflichtenheft hier bearbeiten](https://docs.google.com/document/d/1ECtyGpHY6ecpbT3cRhTiLyyhtv_H_rzFTAUYl0RKHng/edit?usp=sharing)
+
+
 # Kursziele und Zeitplan
 Geosoftware II ist wahrscheinlich einer der anspruchsvollsten Kurse Ihres Studiums.
 Studium. Die Studierenden arbeiten in einer Gruppe an einem Projekt zur Lösung einer komplexen 
