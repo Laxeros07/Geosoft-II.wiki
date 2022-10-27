@@ -1,5 +1,8 @@
 [Pflichtenheft hier bearbeiten](https://docs.google.com/document/d/1ECtyGpHY6ecpbT3cRhTiLyyhtv_H_rzFTAUYl0RKHng/edit?usp=sharing)
 
+# Alles wichtige zum Projekt
+
+* Corporate Design #57ba86
 
 # Kursziele und Zeitplan
 Geosoftware II ist wahrscheinlich einer der anspruchsvollsten Kurse Ihres Studiums.
