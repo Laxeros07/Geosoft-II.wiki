@@ -195,7 +195,7 @@ Satellitenbilder aus anderen Quellen, die für das Modelltraining und die
 und Vorhersagen auf der Grundlage der Standorte und Ausdehnungen des Interessengebiets
 und den Trainingsdaten (und dem gewählten Zeitpunkt)
 - Beispielsatellitendaten für Demonstrationszwecke werden auf dem
-Server
+Server bereitgestellt
 
 ### 1.6.1.2 Vearbeitung
 - Implementierung mindestens eines Standard-Algorithmus für maschinelles Lernen zur LULC-Klassifizierung
