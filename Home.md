@@ -185,19 +185,19 @@ Instanz des Dienstes unter Verwendung reduzierter Datensätze zur Verfügung ges
 ## 1.6.1 Funktionale Anforderungen
 Die folgenden funktionalen Anforderungen erweitern und präzisieren die obigen allgemeinen Anforderungen.
 Die folgenden funktionalen Anforderungen erweitern und verdeutlichen die oben genannten allgemeinen Anforderungen, decken aber möglicherweise nicht alle Funktionen ab, die zur Verwirklichung der Projektziele erforderlich sind.
-Dateneingabe
+### 1.6.1.1 Dateneingabe
 - Unterstützung des Ladens von Trainingsdaten durch direktes Hochladen von Dateien auf den Server
 - Unterstützung des Ladens von Satellitenbildern über einen direkten Datei-Upload auf den Server
 - Unterstützung zumindest der Dateiformate GeoJSON und GeoPackage für Vektordaten und
 GeoTIFF für Rasterdaten
-
 - BONUS-Funktion: Der Server erkennt und verarbeitet automatisch (greift auf,
 Satellitenbilder aus anderen Quellen, die für das Modelltraining und die
 und Vorhersagen auf der Grundlage der Standorte und Ausdehnungen des Interessengebiets
 und den Trainingsdaten (und dem gewählten Zeitpunkt)
 - Beispielsatellitendaten für Demonstrationszwecke werden auf dem
 Server
-Prozesse
+
+### 1.6.1.2 Vearbeitung
 - Implementierung mindestens eines Standard-Algorithmus für maschinelles Lernen zur LULC-Klassifizierung
 cation zur Unterstützung von Training und Vorhersage auf Sentinel-2-Satellitenbilddaten
 - implementiert die Berechnung des AOA
@@ -211,21 +211,22 @@ Verhalten eines Algorithmus steuern
 Vorhersagen und AOA in einer geringeren Auflösung als der nativen Auflösung des verwendeten Satellitenbildes
 - BONUS-Funktion: Ermöglicht es dem Benutzer, das Zielgebiet mit Hilfe von Polygondaten
 (z.B. durch Hochladen einer Datei oder Digitalisieren am Bildschirm)
-Visualisierung
+### 1.6.1.3 Visualisierung
 - Visualisierung der Trainingsorte (falls zutreffend) und des Zielgebiets auf einer Karte
 - Visualisierung der resultierenden Vorhersage auf einer Karte
 - Visualisierung des AOA auf einer Karte
 - Visualisierung von Orten, an denen die Erhebung zusätzlicher Trainingsdaten empfohlen wird
 - Visualisierung (Hervorhebung) von Änderungen des Anwendungsgebiets im Vergleich zur vorherigen
 der vorherigen Auswertung
-Daten-Download
+
+### 1.6.1.4 Download
 - ermöglicht den Download der Vorhersagekarte in einem Standard-Rasterdatenformat
 - Ermöglicht den Download der AOA in einem Standard-Rasterdatenformat
 - Ermöglicht den Download der empfohlenen Standorte für die Trainingsdatenerfassung in einem
 Standard-Vektordatenformat
 - ermöglicht den Download des trainierten Modells (falls zutreffend)
-6
-Bereitstellung
+
+### 1.6.1.4 Bereitstellung
 - Docker/Docker-Compose-Konfigurationen werden für die Paketierung und Bereitstellung verwendet
 - Das entwickelte System kann auf jedem beliebigen Hostsystem eingesetzt werden, ohne dass zusätzliche
 Softwareanforderungen außer aktuellen Versionen von Docker/docker-compose
@@ -233,13 +234,16 @@ Softwareanforderungen außer aktuellen Versionen von Docker/docker-compose
 in Abstimmung mit dem Kunden
 
 ## 1.6.2 Nicht-funktionale Anforderungen
-Schulung und Demonstration Für Schulungs- und Demonstrationszwecke muss eine Ein-Klick
+### 1.6.2.1 Schulung und Demonstration 
+Für Schulungs- und Demonstrationszwecke muss eine Ein-Klick
 Ein-Klick-Setup zur Bereitstellung eines Testszenarios muss bereitgestellt werden. Das Szenario muss einen
 Datensatz und einen Prozess enthalten, der eine schnelle Auswertung ermöglicht, d.h. Verarbeitungszeiten von weniger als 20
 Sekunden. Diese kleinen Datensätze können in den Software-Containern enthalten sein. Der
 Auftragnehmer stellt ein Testskript oder eine Testsuite zur Verfügung, um den Demoprozess auszuführen und die
 mit einem einzigen Befehl oder Klick zu validieren.
-Wartbarkeit Die entwickelte Software muss als Open-Source-Software veröffentlicht werden
+
+### 1.6.2.2 Wartbarkeit 
+Die entwickelte Software muss als Open-Source-Software veröffentlicht werden
 unter einer von der OSI genehmigten Lizenz gemäß den Lizenzanforderungen veröffentlicht werden. Der Auftragnehmer
 muss die Lizenzkompatibilität mit anderer verwendeter oder erweiterter Software sicherstellen.
 Ein etablierter Build- und Paketierungsworkflow sowie ein Abhängigkeitsmanagement
@@ -251,19 +255,27 @@ Dokumentation muss in Markdown-formatierten Dokumentationsdateien erstellt werde
 für Listen, Links, etc. Die Dokumentation muss auf einer Online-Website zur Verfügung gestellt werden.
 Eine gemeinsame Testsoftware, z. B. testthat for R, muss verwendet werden, um Unit- und
 Integrationstests für alle Anforderungen zu realisieren.
-Benutzerfreundlichkeit Das System muss eine intuitive Nutzung unterstützen, so dass die
+
+### 1.6.2.3 Benutzerfreundlichkeit 
+Das System muss eine intuitive Nutzung unterstützen, so dass die
 Zielgruppe seine Funktionen ohne weitere Dokumentation nutzen kann. Gemeinsame Praktiken
-für webbasierte Benutzeroberflächen und Interaktionsparadigmen sollten angewendet werden. Die Benutzer
-Benutzeroberfläche und die Visualisierung müssen für farbenblinde Benutzer geeignet sein. Das System muss
+für webbasierte Benutzeroberflächen und Interaktionsparadigmen sollten angewendet werden.
+Die Benutzeroberfläche und die Visualisierung müssen für farbenblinde Benutzer geeignet sein. 
 Das System muss mit Browsern getestet und voll funktionsfähig sein, die mindestens 80 % der derzeitigen Nutzer repräsentieren.
-Leistung Im Allgemeinen muss eine Benutzerinteraktion zu einer Änderung der Anzeige innerhalb von
+
+### 1.6.2.4 Leistung 
+Im Allgemeinen muss eine Benutzerinteraktion zu einer Änderung der Anzeige innerhalb von
 1 Sekunde führen, damit sich der Benutzer auf seinen aktuellen Gedankengang konzentrieren kann; komplexe Seiten
 komplexe Seiteninhalte können asynchron geladen werden; interaktive Visualisierungen müssen innerhalb von
-0,1 Sekunden reagieren, um dem Nutzer den Eindruck einer direkten Manipulation zu vermitteln.4
-Bereitstellung Docker muss verwendet werden, um eine einfache Bereitstellung zu gewährleisten. Die verwendeten Images müssen
+0,1 Sekunden reagieren, um dem Nutzer den Eindruck einer direkten Manipulation zu vermitteln.
+
+### 1.6.2.5 Bereitstellung 
+Docker muss verwendet werden, um eine einfache Bereitstellung zu gewährleisten. Die verwendeten Images müssen
 auf Dockerdateien beruhen, die als Teil des Quellcodes veröffentlicht werden, und alle Basis-Images
 sollten auf Docker Hub (oder vergleichbar) gehostet werden.
-Projektmanagement Der Kunde muss Zugang zum Online-Aufgabenmanagement des Auftragnehmers erhalten, um den Fortschritt zu verfolgen.
+
+### 1.6.2.6 Projektmanagement 
+Der Kunde muss Zugang zum Online-Aufgabenmanagement des Auftragnehmers erhalten, um den Fortschritt zu verfolgen.
 Online-Aufgabenverwaltung des Auftragnehmers erhalten, um den Fortschritt zu überwachen.
 
 # 1.7 Leistungen und Fristen
