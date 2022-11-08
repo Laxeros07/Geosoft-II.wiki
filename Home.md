@@ -4,7 +4,7 @@
 
 # Alles wichtige zum Projekt
 
-* Corporate Design #57ba86
+* Corporate Design #57ba86 grün und #005288 blau aus logo
 
 # Kursziele und Zeitplan
 Geosoftware II ist wahrscheinlich einer der anspruchsvollsten Kurse Ihres Studiums.
