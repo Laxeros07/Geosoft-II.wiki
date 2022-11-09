@@ -6,6 +6,9 @@
 
 * Corporate Design #57ba86 grün und #005288 blau aus logo
 
+#Bildquellen:
+*Esel: https://siegburg.de/stadtleben-aktuelles/newsletter/021659/index.html
+
 # Kursziele und Zeitplan
 Geosoftware II ist wahrscheinlich einer der anspruchsvollsten Kurse Ihres Studiums.
 Studium. Die Studierenden arbeiten in einer Gruppe an einem Projekt zur Lösung einer komplexen 
