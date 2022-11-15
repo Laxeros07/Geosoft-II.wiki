@@ -2,6 +2,11 @@
 
 [Pflichtenheftpräsi](https://docs.google.com/presentation/d/1R9RK7wwaXzwobRlS4-C_HBv5oPK49hdOsuEWUWpjvsE/edit#slide=id.g17c3d2225a3_0_47)
 
+Fragen:
+- Trainingspolygone nach erstellen noch bearbeiten ?
+- hochladen mehrerer Datein möglich ?
+
+
 # Alles wichtige zum Projekt
 
 * Corporate Design #57ba86 grün und #005288 blau aus logo
