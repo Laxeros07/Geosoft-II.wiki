@@ -5,6 +5,10 @@
 Fragen:
 - Trainingspolygone nach erstellen noch bearbeiten ?
 - hochladen mehrerer Datein möglich ?
+- Das Docker Problem -> routen werden nicht geladen  
+- Wir müssen über ein Input Feld Daten hochladen (z.B. ein GeoTiff) und die Frage ist dann wie man auf der Server Seite mit einem Post Befehl auf die Daten zugreifen kann, die man gerade hochgeladen hat?
+Weil man auf der Server nicht auf die Daten der Client Seite zugreifen kann richtig? 
+Und wir müssen das auf der Server Seite hochladen, weil wir nur da mit mongodb kommunizieren können
 
 
 # Alles wichtige zum Projekt
