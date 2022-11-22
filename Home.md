@@ -4,6 +4,8 @@
 
 [Status Report I](https://docs.google.com/presentation/d/1CpJ8OQyCbICtTpSLHUKY71KD03wA2OzpykE1Tvia0XE/edit#slide=id.p)
 
+https://geotiffjs.github.io/geotiff.js/
+
 Fragen:
 - Trainingspolygone nach erstellen noch bearbeiten ?
 - hochladen mehrerer Datein möglich ?
