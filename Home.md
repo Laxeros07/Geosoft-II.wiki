@@ -2,7 +2,7 @@
 
 [Pflichtenheftpräsi](https://docs.google.com/presentation/d/1R9RK7wwaXzwobRlS4-C_HBv5oPK49hdOsuEWUWpjvsE/edit#slide=id.g17c3d2225a3_0_47)
 
-[Status Report I](https://docs.google.com/presentation/d/1CpJ8OQyCbICtTpSLHUKY71KD03wA2OzpykE1Tvia0XE/edit#slide=id.p)
+[Status Reports](https://docs.google.com/presentation/d/1CpJ8OQyCbICtTpSLHUKY71KD03wA2OzpykE1Tvia0XE/edit#slide=id.p)
 
 https://geotiffjs.github.io/geotiff.js/
 
